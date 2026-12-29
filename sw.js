@@ -9,7 +9,7 @@ const ASSETS = [
   "./README.md",
   "./assets/icon-192-CanXNT_6.png",
   "./assets/index-9_blq3wg.css",
-  "./assets/index-t5vZ7O25.js",
+  "./assets/index-BLeg_77l.js",
   "./assets/manifest-CSrL3UuA.json",
   "./assets/meshopt_decoder.module-CkuQsJa_.js",
   "./icons/icon-192.png",
