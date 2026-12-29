@@ -1,0 +1,18 @@
+Hand models
+===========
+
+The hands in this prototype are the CC0 "3D Human Hand Model"
+published at:
+https://willitblender.dev/assets/1fda09d0-bcdd-4696-a555-aff3022443ea
+
+The asset page states the model is CC0 1.0 Universal: free to use,
+modify, and redistribute, including commercially, with no attribution
+required. The right hand is the downloaded GLB. The left hand is a
+mirrored copy made for this prototype.
+
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+The forearm continuation, sleeve, table, tiles, and gesture motion are
+original to this prototype.
+
+The earlier MakeHuman CC0 hand crop is no longer used.
