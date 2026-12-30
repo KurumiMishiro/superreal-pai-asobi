@@ -1,4 +1,4 @@
-const CACHE = 'pai-asobi-v14';
+const CACHE = 'pai-asobi-v15-af954da03256';
 const ASSETS = [
   "./",
   "./index.html",
@@ -9,7 +9,7 @@ const ASSETS = [
   "./README.md",
   "./assets/icon-192-CanXNT_6.png",
   "./assets/index-9_blq3wg.css",
-  "./assets/index-BLeg_77l.js",
+  "./assets/index-LrX7Alcz.js",
   "./assets/manifest-CSrL3UuA.json",
   "./assets/meshopt_decoder.module-CkuQsJa_.js",
   "./icons/icon-192.png",
