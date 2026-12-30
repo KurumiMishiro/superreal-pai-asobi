@@ -1,4 +1,4 @@
-const CACHE = 'pai-asobi-v15-af954da03256';
+const CACHE = 'pai-asobi-v16-e14ddd18baa1';
 const ASSETS = [
   "./",
   "./index.html",
@@ -8,8 +8,8 @@ const ASSETS = [
   "./LICENSE.txt",
   "./README.md",
   "./assets/icon-192-CanXNT_6.png",
-  "./assets/index-9_blq3wg.css",
-  "./assets/index-LrX7Alcz.js",
+  "./assets/index-D4lowYeb.js",
+  "./assets/index-D_W-5qNP.css",
   "./assets/manifest-CSrL3UuA.json",
   "./assets/meshopt_decoder.module-CkuQsJa_.js",
   "./icons/icon-192.png",
