@@ -7,30 +7,29 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="牌遊び" />
-  <title>牌遊び SuperReal</title>
+  <meta name="apple-mobile-web-app-title" content="SuperReal" />
+  <title>無聴雀SuperReal</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-  <script type="module" crossorigin src="./assets/index-D4lowYeb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D_W-5qNP.css">
+  <script type="module" crossorigin src="./assets/index-dFtRuaR3.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/ios-CMForHf2.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BbgwjBr3.css">
 </head>
 <body>
-  <div id="app">
-    <canvas id="view"></canvas>
-    <div id="hud"></div>
-    <div id="boot">
-      <div class="boot-card">
-        <p class="boot-kicker">牌遊び SuperReal</p>
-        <h1>竹の牌に触れる</h1>
-        <p id="bootLabel">卓を用意しています</p>
-        <div class="boot-bar"><div id="bootFill"></div></div>
-        <p id="bootPct">0%</p>
-        <button id="startBtn" type="button" hidden>はじめる</button>
-        <p class="boot-note">横向きがおすすめです。音は、はじめるを押すと鳴ります。</p>
-        <p class="credit">牌画提供：YUKITO WORKS</p>
-      </div>
+  <main class="menu" id="menu">
+    <div class="card">
+      <p class="kicker">SuperReal</p>
+      <h1>無聴雀SuperReal</h1>
+      <p class="sub">牌遊びと、CPUとの対局ができます。</p>
+      <div class="modes" id="modes"></div>
+      <p class="note" id="matchNote" hidden>対局は iPadなど大きい画面向けです。</p>
+      <button class="override" id="overrideBtn" type="button" hidden>それでも遊ぶ</button>
+      <label class="auto-opt" id="autoOpt"><input type="checkbox" id="autoMode" /> オートモード／全自動で観戦する（自席もCPU）</label>
+      <a class="go" id="playLink" href="./play.html">牌遊びを始める</a>
+      <p class="credit">牌画提供：YUKITO WORKS</p>
     </div>
-  </div>
+  </main>
 </body>
 </html>

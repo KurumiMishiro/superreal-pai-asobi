@@ -20,9 +20,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-この MIT License は、牌遊び SuperReal のプログラム（HTML、CSS、JavaScript、
-ビルド設定）にだけ適用します。牌画、手のモデル、その他の素材には、それぞれの
-ライセンスが適用されます。
+この MIT License は、無聴雀SuperReal の公開サイトと牌遊びのプログラム
+（HTML、CSS、JavaScript、ビルド設定）にだけ適用します。牌画、手のモデル、
+その他の素材には、それぞれのライセンスが適用されます。
 
 - 牌画：public/tiles/yukito/LICENSE.txt および CREDITS.txt（牌画提供：YUKITO WORKS）
 - 手のモデル：models/HANDS_LICENSE.txt

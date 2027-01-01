@@ -1,16 +1,26 @@
 {
-  "name": "牌遊び SuperReal",
-  "short_name": "牌遊び",
-  "description": "竹の牌に触れて遊ぶ、スマートフォン向けの牌遊び。",
+  "name": "無聴雀SuperReal",
+  "short_name": "SuperReal",
+  "description": "牌遊びと、iPadなど大きい画面でのCPU対局。",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
-  "orientation": "landscape",
+  "orientation": "any",
   "background_color": "#120e0b",
   "theme_color": "#1a1410",
   "icons": [
-    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
