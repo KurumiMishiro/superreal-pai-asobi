@@ -1,4 +1,4 @@
-const CACHE = 'superreal-site-v23-07995ae60959';
+const CACHE = 'superreal-site-v24-ba6d033226bc';
 const ASSETS = [
   "./",
   "./index.html",
@@ -10,13 +10,13 @@ const ASSETS = [
   "./assets/index-BbgwjBr3.css",
   "./assets/index-dFtRuaR3.js",
   "./assets/ios-CMForHf2.js",
+  "./assets/match-BNYUpC0f.js",
   "./assets/match-D7Vxr8Fl.css",
-  "./assets/match-DPTHEqYK.js",
   "./assets/meshopt_decoder.module-CkuQsJa_.js",
   "./assets/modulepreload-polyfill-B5Qt9EMX.js",
+  "./assets/play-BjD6eSBO.js",
   "./assets/play-Cv9xB_3u.css",
-  "./assets/play-CyQ9wWjn.js",
-  "./assets/sandbox-Dz7Ps1wg.js",
+  "./assets/sandbox-BOE5EKNE.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./manifest.json",
