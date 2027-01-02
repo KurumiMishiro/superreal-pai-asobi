@@ -1,4 +1,4 @@
-import"./modulepreload-polyfill-B5Qt9EMX.js";import{G as Ct,Q as F,V as p,s as W,c as ht,T as q,a as O,C as Pt,S as Ht,M as at,b as st,B as et,d as j,e as U,f as ct,g as Lt,r as ft,i as Rt,h as It,j as $t,k as Wt,l as qt,m as Bt,n as Ft,o as zt,p as Et,q as Vt,O as dt}from"./sandbox-aHrgqV1Z.js";import{M as Ut,b as S,a as Gt,p as _t,c as Nt,d as Ot,r as jt,e as Yt,f as Qt}from"./ios-CMForHf2.js";function Zt(h,t){h.innerHTML=`
+import"./modulepreload-polyfill-B5Qt9EMX.js";import{G as Ct,Q as F,V as p,s as W,c as ht,T as q,a as O,C as Pt,S as Ht,M as at,b as st,B as et,d as j,e as U,f as ct,g as Lt,r as ft,i as Rt,h as It,j as $t,k as Wt,l as qt,m as Bt,n as Ft,o as zt,p as Et,q as Vt,O as dt}from"./sandbox-BHowg5ew.js";import{M as Ut,b as S,a as Gt,p as _t,c as Nt,d as Ot,r as jt,e as Yt,f as Qt}from"./ios-CMForHf2.js";function Zt(h,t){h.innerHTML=`
     <div class="title" id="title">
       <div class="card">
         <h1>無聴雀SuperReal</h1>
