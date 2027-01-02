@@ -1,4 +1,4 @@
-const CACHE = 'superreal-site-v24-9a127c16e36a';
+const CACHE = 'superreal-site-v24-46f6b91cce66';
 const ASSETS = [
   "./",
   "./index.html",
@@ -10,12 +10,12 @@ const ASSETS = [
   "./assets/index-BbgwjBr3.css",
   "./assets/index-dFtRuaR3.js",
   "./assets/ios-CMForHf2.js",
-  "./assets/match-CnymZ1TP.js",
-  "./assets/match-w_VZUBKn.css",
+  "./assets/match-B8rJ-MY8.css",
+  "./assets/match-Bbc2wXnf.js",
   "./assets/meshopt_decoder.module-CkuQsJa_.js",
   "./assets/modulepreload-polyfill-B5Qt9EMX.js",
-  "./assets/play-CDwXlHp7.css",
-  "./assets/play-nhXomtEJ.js",
+  "./assets/play-Brd_Y_G2.css",
+  "./assets/play-wiqmq_4v.js",
   "./assets/sandbox-BOE5EKNE.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
@@ -60,7 +60,8 @@ const ASSETS = [
   "./tiles/yukito/33_hatsu.png",
   "./tiles/yukito/34_chun.png",
   "./tiles/yukito/CREDITS.txt",
-  "./tiles/yukito/LICENSE.txt"
+  "./tiles/yukito/LICENSE.txt",
+  "./はじめに.txt"
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));

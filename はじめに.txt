@@ -1,0 +1,6 @@
+無聴雀SuperReal v24
+
+木の卓と青緑の羅紗、竹の裏と樹脂の組木で、牌遊びと CPU 対局ができます。
+
+牌画提供：YUKITO WORKS
+ライセンスと出典は LICENSE.txt と CREDITS.txt にあります。
